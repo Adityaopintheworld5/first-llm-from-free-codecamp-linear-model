@@ -87,5 +87,5 @@ class linearRegressionModel(nn.Module):
         return self.linear_layer(x)
 
 torch.manual_seed(42)
-model_1 = linearRegressionModel()
-model_1, model_1.state_dict()
+model_v1 = linearRegressionModel()
+model_v1, model_1.state_dict()
