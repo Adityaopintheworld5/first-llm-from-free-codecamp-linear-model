@@ -84,3 +84,7 @@ class linearRegressionModel(nn.Module):
         super().__init__()
         self.linear_layer = nn.Linear(in_features = 1, out_features = 1)
     def forward(self, x: torch.Tensor) -> torch.Tensor
+
+torch.manual_seed(42)
+model_1, model.state_dict()
+model_1 = linearRegressionModel()
