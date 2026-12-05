@@ -88,4 +88,4 @@ class linearRegressionModel(nn.Module):
 
 torch.manual_seed(42)
 model_v1 = linearRegressionModel()
-model_v1, model_v1.state_dict()
+print(model_v1, model_v1.state_dict())
